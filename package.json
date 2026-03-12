@@ -1,0 +1,12 @@
+{
+  "name": "couple-ping-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
